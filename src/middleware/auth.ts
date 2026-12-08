@@ -37,7 +37,7 @@ if (
   req.dbUser = dbUser;
 
   return next();
-}
+} 
 
   const token = authHeader.slice('Bearer '.length).trim();
   if (!token) {
