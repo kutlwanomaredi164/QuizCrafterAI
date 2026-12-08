@@ -30,7 +30,10 @@ export default function App() {
       <AuthProvider>
         <BrowserRouter>
           <Routes>
-            <Route path="/" element={<LandingPage />} />
+            <Route
+              path="/"
+              element={<Navigate to="/dashboard" replace />}
+             />
             <Route
               path="/dashboard"
               element={
