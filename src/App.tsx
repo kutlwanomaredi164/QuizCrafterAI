@@ -21,20 +21,6 @@ import { AdminPage } from './pages/AdminPage.tsx';
 const ProtectedWorkspace: React.FC<{ children: React.ReactNode }> = ({
   children,
 }) => {
-  const { firebaseUser, loading } = useAuth();
-
-  if (loading) {
-    return (
-      <div className="min-h-screen flex items-center justify-center bg-white text-sm text-slate-500">
-        Loading workspace...
-      </div>
-    );
-  }
-
-  if (!firebaseUser) {
-    return <Navigate to="/" replace />;
-  }
-
   return <AppShell>{children}</AppShell>;
 };
 
