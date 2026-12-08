@@ -17,7 +17,10 @@ export const requireAuth = async (
   next: NextFunction
 ) => {
   const authHeader = req.headers.authorization;
-if (!authHeader || !authHeader.startsWith('Bearer ')) {
+if (
+  process.env.NODE_ENV !== 'production' &&
+  (!authHeader || !authHeader.startsWith('Bearer '))
+) {
 
   const dbUser = await getOrCreateUser({
     uid: 'dev-user',
