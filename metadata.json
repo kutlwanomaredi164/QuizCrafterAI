@@ -1,0 +1,6 @@
+{
+  "name": "QuizCraft AI",
+  "description": "Learning Intelligence Platform that transforms study notes, PDFs, DOCX, and slides into knowledge graphs, adaptive quizzes, exams, flashcards, and mastery analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
